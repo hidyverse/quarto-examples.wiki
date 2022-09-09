@@ -1,0 +1,9 @@
+---
+format: gfm
+---
+
+## Open Science & Cyverse Lecture
+
+### With Tyson Swetnam
+
+![](https://freesvg.org/img/Prismatic-Low-Poly-Lungs-Silhouette.png){fig-align="center" width="328"}

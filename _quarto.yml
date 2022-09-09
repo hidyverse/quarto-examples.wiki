@@ -1,0 +1,5 @@
+project:
+  render:
+    - Home.qmd
+    - Cyverse.qmd
+    - _Footer.qmd

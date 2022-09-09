@@ -1,0 +1,5 @@
+---
+format: gfm
+---
+
+## Learning Log under construction `r fontawesome::fa("stop")` 
