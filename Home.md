@@ -1,1 +1,1 @@
-Welcome to the quarto-examples wiki!
+FOSS Learning Log under construction here! 
